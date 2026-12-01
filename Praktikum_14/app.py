@@ -170,7 +170,7 @@ except Exception as e:
 
 # ---------------------------------------------------------------- Header
 st.markdown(
-    '<h1 class="app-title">wayauuu</h1>'
+    '<h1 class="app-title">Cek risiko penyakit ginjal kronis</h1>'
     '<p class="app-sub">Isi hasil pemeriksaan pasien, lalu hitung probabilitas CKD dari model '
     "machine learning. Nilai awal sudah diisi dengan nilai normal, ubah sesuai data pasien.</p>",
     unsafe_allow_html=True,
