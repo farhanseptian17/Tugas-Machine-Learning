@@ -7,7 +7,7 @@ import pandas as pd
 import sklearn
 import streamlit as st
 
-st.set_page_config(page_title="Prediksi Penyakit Ginjal Kronis", page_icon="🩺", layout="wide")
+st.set_page_config(page_title="wayauuu", page_icon="🩺", layout="wide")
 
 NUM_COLS = ["age", "bp", "sg", "al", "su", "bgr", "bu", "sc", "sod", "pot", "hemo", "pcv", "wc", "rc"]
 CAT_COLS = ["rbc", "pc", "pcc", "ba", "htn", "dm", "cad", "appet", "pe", "ane"]
