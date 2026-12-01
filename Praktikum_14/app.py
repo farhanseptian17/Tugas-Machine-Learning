@@ -1,7 +1,10 @@
 # app.py
 # Jalankan dengan: streamlit run app.py
+from pathlib import Path
+
 import joblib
 import pandas as pd
+import sklearn
 import streamlit as st
 
 st.set_page_config(page_title="Prediksi Penyakit Ginjal Kronis", page_icon="🩺", layout="wide")
@@ -9,13 +12,32 @@ st.set_page_config(page_title="Prediksi Penyakit Ginjal Kronis", page_icon="🩺
 NUM_COLS = ["age", "bp", "sg", "al", "su", "bgr", "bu", "sc", "sod", "pot", "hemo", "pcv", "wc", "rc"]
 CAT_COLS = ["rbc", "pc", "pcc", "ba", "htn", "dm", "cad", "appet", "pe", "ane"]
 
+# Path absolut berdasarkan lokasi app.py, bukan working directory
+MODEL_PATH = Path(__file__).resolve().parent / "model_ckd.pkl"
+
 
 @st.cache_resource
 def load_model():
-    return joblib.load("model_ckd.pkl")
+    if not MODEL_PATH.exists():
+        raise FileNotFoundError(
+            f"File model tidak ditemukan: {MODEL_PATH}. "
+            "Pastikan model_ckd.pkl ada di repo GitHub, satu folder dengan app.py."
+        )
+    return joblib.load(MODEL_PATH)
 
 
-model = load_model()
+try:
+    model = load_model()
+except FileNotFoundError as e:
+    st.error(str(e))
+    st.stop()
+except Exception as e:
+    st.error(
+        "Model gagal dimuat, kemungkinan versi scikit-learn berbeda dengan saat training.\n\n"
+        f"scikit-learn di server: {sklearn.__version__}\n\n"
+        f"Detail: {type(e).__name__}: {e}"
+    )
+    st.stop()
 
 st.title("🩺 Prediksi Risiko Penyakit Ginjal Kronis (CKD)")
 st.caption(
