@@ -7,7 +7,7 @@ import pandas as pd
 import sklearn
 import streamlit as st
 
-st.set_page_config(page_title="wayauuu", page_icon="🩺", layout="wide")
+st.set_page_config(page_title="Prediksi Penyakit Ginjal Kronis", page_icon="🩺", layout="wide")
 
 NUM_COLS = ["age", "bp", "sg", "al", "su", "bgr", "bu", "sc", "sod", "pot", "hemo", "pcv", "wc", "rc"]
 CAT_COLS = ["rbc", "pc", "pcc", "ba", "htn", "dm", "cad", "appet", "pe", "ane"]
@@ -170,7 +170,7 @@ except Exception as e:
 
 # ---------------------------------------------------------------- Header
 st.markdown(
-    '<h1 class="app-title">Cek risiko penyakit ginjal kronis</h1>'
+    '<h1 class="app-title">wayauuu</h1>'
     '<p class="app-sub">Isi hasil pemeriksaan pasien, lalu hitung probabilitas CKD dari model '
     "machine learning. Nilai awal sudah diisi dengan nilai normal, ubah sesuai data pasien.</p>",
     unsafe_allow_html=True,
