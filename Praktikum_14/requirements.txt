@@ -1,9 +1,5 @@
-pandas
-numpy
-matplotlib
-seaborn
-scikit-learn
-joblib
 streamlit
-flask
-jupyter
+scikit-learn==1.9.1
+numpy>=2.0
+pandas
+joblib
