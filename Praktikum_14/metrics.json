@@ -1,0 +1,108 @@
+{
+  "model_terpilih": "Random Forest",
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "roc_auc": 1.0,
+  "n_total": 400,
+  "n_train": 320,
+  "n_test": 80,
+  "n_ckd": 250,
+  "n_notckd": 150,
+  "n_fitur": 24,
+  "tabel": [
+    {
+      "model": "Decision Tree",
+      "f1_cv": 0.9800000000000001,
+      "accuracy": 0.9875,
+      "precision": 1.0,
+      "recall": 0.98,
+      "f1": 0.98989898989899,
+      "roc_auc": 0.99,
+      "interpretability": 5,
+      "skor_gabungan": 0.986,
+      "confusion_matrix": {
+        "tn": 30,
+        "fp": 0,
+        "fn": 1,
+        "tp": 49
+      },
+      "params": {
+        "min_samples_leaf": 1,
+        "max_depth": 7,
+        "criterion": "entropy"
+      },
+      "dipakai": false
+    },
+    {
+      "model": "Random Forest",
+      "f1_cv": 0.9950617283950617,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "interpretability": 3,
+      "skor_gabungan": 0.8765432098765431,
+      "confusion_matrix": {
+        "tn": 30,
+        "fp": 0,
+        "fn": 0,
+        "tp": 50
+      },
+      "params": {
+        "n_estimators": 100,
+        "min_samples_leaf": 1,
+        "max_depth": 5
+      },
+      "dipakai": true
+    },
+    {
+      "model": "Gradient Boosting",
+      "f1_cv": 0.9901234567901234,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "interpretability": 2,
+      "skor_gabungan": 0.8130864197530863,
+      "confusion_matrix": {
+        "tn": 30,
+        "fp": 0,
+        "fn": 0,
+        "tp": 50
+      },
+      "params": {
+        "n_estimators": 200,
+        "max_depth": 2,
+        "learning_rate": 0.05
+      },
+      "dipakai": false
+    },
+    {
+      "model": "SVM",
+      "f1_cv": 0.9949367088607595,
+      "accuracy": 0.975,
+      "precision": 1.0,
+      "recall": 0.96,
+      "f1": 0.9795918367346939,
+      "roc_auc": 1.0,
+      "interpretability": 2,
+      "skor_gabungan": 0.8164556962025316,
+      "confusion_matrix": {
+        "tn": 30,
+        "fp": 0,
+        "fn": 2,
+        "tp": 48
+      },
+      "params": {
+        "kernel": "linear",
+        "gamma": "scale",
+        "C": 0.1
+      },
+      "dipakai": false
+    }
+  ]
+}
